@@ -1,0 +1,17 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'RecordedOutcomes.collision_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordedOutcomes.collision_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordedOutcomes.refinement_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordedOutcomes.separated_iff_label' does not depend on any axioms
+'RecordedOutcomes.proper_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCuts.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCuts.free_cell' depends on axioms: [propext, Quot.sound]
+'RecordCuts.surprise' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc13250.py) ===
+Three-event laws, strict passes, weak counterexamples 1716 15 1
+Eight-flag coverage 161/204 block sizes 1 through 8
+Phase i, row purities, tree bonds, nested and fixed-qubit witnesses, 855 rectangular thresholds passed
+Graph controls and 240 codes, Bell controls, 25 rectangles, 1000 refinements passed
+Likelihood subset cases, strict inequalities 1008 549
+All finite exact checks passed
